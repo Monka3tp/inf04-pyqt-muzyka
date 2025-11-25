@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>992</width>
+    <height>275</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MojeDźwięki. Wykonał: 123456789112</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: seagreen;</string>
+  </property>
+  <layout class="QGridLayout" name="gl_glowny" rowstretch="3,0,0">
+   <item row="2" column="1">
+    <layout class="QHBoxLayout" name="hl_pobieranie">
+     <item>
+      <widget class="QLabel" name="lbl_pobrania">
+       <property name="minimumSize">
+        <size>
+         <width>200</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>50</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: #61D918; font: 20pt;</string>
+       </property>
+       <property name="text">
+        <string>1234567890</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_pobierz">
+       <property name="minimumSize">
+        <size>
+         <width>100</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>100</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: bold 20pt; background-color: #61D918;</string>
+       </property>
+       <property name="text">
+        <string>Pobierz</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item row="0" column="2" rowspan="3">
+    <widget class="QPushButton" name="btn_prawo">
+     <property name="text">
+      <string/>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/images/obraz2.png</normaloff>:/images/obraz2.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>100</width>
+       <height>70</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="0" rowspan="3">
+    <widget class="QPushButton" name="btn_lewo">
+     <property name="text">
+      <string/>
+     </property>
+     <property name="icon">
+      <iconset>
+       <normaloff>:/images/obraz3.png</normaloff>:/images/obraz3.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>100</width>
+       <height>70</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <layout class="QHBoxLayout" name="hl_srodek" stretch="0,5">
+     <item>
+      <widget class="QLabel" name="lbl_winyl">
+       <property name="minimumSize">
+        <size>
+         <width>200</width>
+         <height>200</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>200</height>
+        </size>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="pixmap">
+        <pixmap>:/images/obraz.png</pixmap>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="vl_opis" stretch="0,0,0">
+       <item>
+        <widget class="QLabel" name="lbl_zespol">
+         <property name="styleSheet">
+          <string notr="true">color: white; font-size: 50pt;</string>
+         </property>
+         <property name="text">
+          <string>Nazwa zespołu</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="lbl_album">
+         <property name="styleSheet">
+          <string notr="true">color: white; font: italic 30pt;</string>
+         </property>
+         <property name="text">
+          <string>Nazwa albumu</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="hl_dane">
+         <item>
+          <widget class="QLabel" name="lbl_liczba_utworow">
+           <property name="styleSheet">
+            <string notr="true">color: #61D918; font: 20pt;</string>
+           </property>
+           <property name="text">
+            <string>utworów</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="lbl_rok">
+           <property name="styleSheet">
+            <string notr="true">color: #61D918; font: 20pt;</string>
+           </property>
+           <property name="text">
+            <string>0000</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
